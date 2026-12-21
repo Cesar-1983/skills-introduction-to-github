@@ -1,4 +1,4 @@
-# El ciclo de vida de un Pull Request (PR) abarca desde que subes tus cambios a una rama hasta que se integran en el código principal mediante un merge.
+# **El ciclo de vida de un Pull Request (PR) abarca desde que subes tus cambios a una rama hasta que se integran en el código principal mediante un merge.**
 
 ## **1. Creación y preparación (Open / Draft)**
 
